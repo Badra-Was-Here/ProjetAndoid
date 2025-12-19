@@ -1,3 +1,13 @@
 <resources>
     <string name="app_name">TP</string>
+    <string name="title_companies">🏢 IT Companies in Sfax</string>
+    <string name="btn_add_company">➕ Add Company</string>
+    <string name="btn_manage_users">👥 Manage Users</string>
+    <string name="btn_logout">LOGOUT</string>
+    <string name="btn_favorites">⭐ My Favorites</string>
+    <string name="search_company_hint">🔍 Search a company</string>
+
+    <string name="sort_az">🔤 A–Z</string>
+    <string name="sort_za">🔤 Z–A</string>
+    <string name="sort_date">📅 Date</string>
 </resources>

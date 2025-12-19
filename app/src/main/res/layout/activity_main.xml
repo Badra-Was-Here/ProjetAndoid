@@ -12,9 +12,10 @@
         android:orientation="vertical">
 
 
-        <!-- Titre -->
+        <!-- Title -->
         <TextView
-            android:text="🏢 IT Companies in Sfax"
+            android:id="@+id/tvTitle"
+            android:text="@string/title_companies"
             android:textSize="22sp"
             android:textStyle="bold"
             android:textColor="#1976D2"
@@ -22,6 +23,25 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginBottom="16dp" />
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical|end"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Language"
+                android:textSize="16sp"
+                android:layout_marginEnd="8dp"/>
+
+            <Switch
+                android:id="@+id/switchLanguage"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"/>
+        </LinearLayout>
 
         <!-- Stats Buttons -->
         <LinearLayout
@@ -45,7 +65,7 @@
 
             <Button
                 android:id="@+id/btnTotalUsers"
-                android:text="👤 0 Total users"
+                android:text="👤 0 Total Users"
                 android:textSize="20sp"
                 android:layout_width="180dp"
                 android:layout_height="wrap_content"
@@ -58,42 +78,40 @@
                 android:padding="12dp" />
         </LinearLayout>
 
-    <LinearLayout
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:layout_marginBottom="1dp"
-        android:gravity="center">
-
-        <!-- Bouton Logout -->
-        <Button
-            android:id="@+id/btnLogout"
-            android:text="LOGOUT"
-            android:layout_width="0dp"
-            android:layout_weight="1"
-            android:layout_height="match_parent"
-            android:layout_marginEnd="8dp"
-            android:backgroundTint="@android:color/holo_red_light"
-            android:textColor="@android:color/white"
-            android:textStyle="bold"
-            android:padding="12dp" />
-        <!-- Bouton AJOUTER -->
-        <Button
-            android:id="@+id/btnAddCompany"
-            android:layout_width="0dp"
-            android:layout_weight="1"
+        <!-- Logout & Add Company -->
+        <LinearLayout
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginStart="8dp"
+            android:orientation="horizontal"
+            android:layout_marginBottom="1dp"
+            android:gravity="center">
 
-            android:backgroundTint="#7AA6B3"
-            android:padding="12dp"
-            android:text="➕ Ajouter une entreprise"
-            android:textColor="@android:color/white"
-            android:textStyle="bold" />
-    </LinearLayout>
+            <Button
+                android:id="@+id/btnLogout"
+                android:text="@string/btn_logout"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:layout_marginEnd="8dp"
+                android:backgroundTint="@android:color/holo_red_light"
+                android:textColor="@android:color/white"
+                android:textStyle="bold"
+                android:padding="12dp" />
 
+            <Button
+                android:id="@+id/btnAddCompany"
+                android:text="@string/btn_add_company"
+                android:layout_width="0dp"
+                android:layout_weight="1"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="8dp"
+                android:backgroundTint="#7AA6B3"
+                android:textColor="@android:color/white"
+                android:textStyle="bold"
+                android:padding="12dp" />
+        </LinearLayout>
 
-        <!-- Bouton Manage Users -->
+        <!-- Manage Users -->
         <Button
             android:id="@+id/btnManageUsers"
             android:layout_width="match_parent"
@@ -102,13 +120,14 @@
             android:layout_marginBottom="5dp"
             android:backgroundTint="#4CAF50"
             android:padding="12dp"
-            android:text="👥 Manage Users"
+            android:text="@string/btn_manage_users"
             android:textColor="@android:color/white"
-            android:textStyle="bold"
-            />
+            android:textStyle="bold" />
+
+        <!-- Favorites -->
         <Button
             android:id="@+id/btnFavorites"
-            android:text="⭐ My Favorites"
+            android:text="@string/btn_favorites"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginTop="0dp"
@@ -116,19 +135,19 @@
             android:backgroundTint="#E91E63"
             android:padding="12dp"
             android:textColor="@android:color/white"
-            android:textStyle="bold"
-            />
+            android:textStyle="bold" />
 
+        <!-- Search -->
         <EditText
             android:id="@+id/etSearchCompany"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="🔍 Rechercher une entreprise"
+            android:hint="@string/search_company_hint"
             android:padding="12dp"
             android:background="@android:drawable/edit_text"
-            android:inputType="text"
-            />
-        <!-- Tri buttons -->
+            android:inputType="text" />
+
+        <!-- Sort Buttons -->
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -138,31 +157,31 @@
 
             <Button
                 android:id="@+id/btnSortAZ"
-                android:text="🔤 A–Z"
+                android:text="@string/sort_az"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content" />
 
             <Button
                 android:id="@+id/btnSortZA"
-                android:text="🔤 Z–A"
+                android:text="@string/sort_za"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="10dp" />
 
             <Button
                 android:id="@+id/btnSortDate"
-                android:text="📅 Date"
+                android:text="@string/sort_date"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
                 android:layout_marginStart="10dp" />
         </LinearLayout>
 
-
+        <!-- RecyclerView -->
         <androidx.recyclerview.widget.RecyclerView
             android:id="@+id/listCompanies"
             android:orientation="vertical"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"/>
+            android:layout_height="wrap_content" />
 
     </LinearLayout>
 </ScrollView>
